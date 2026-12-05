@@ -1,0 +1,44 @@
+name: GGSR daily lessons and Pages
+on:
+  schedule:
+    - cron: '7 23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: ggsr-daily-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate and append due lessons
+        run: python3 scripts/publish_daily.py
+      - name: Commit only lesson data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add lessons.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish due GGSR lessons'
+            git push origin HEAD:main
+          fi
+      - name: Stage existing app only
+        run: |
+          mkdir -p _site
+          cp index.html sw.js manifest.json cover.jpg icon-192.png icon-512.png lessons.json _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
