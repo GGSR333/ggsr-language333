@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "day-003",
+  "date": "2026-12-07",
+  "creator": "Moon Choon Sik",
+  "theme": "시작이 반입니다.",
+  "url": "https://ggsr333.github.io/ggsr6/",
+  "languages": [
+    {
+      "locale": "ko",
+      "label": "한국어",
+      "sentence": "시작이 반입니다.",
+      "pronunciation": "Sijagi banimnida.",
+      "keywords": [
+        {
+          "word": "시작",
+          "meaning": "시작"
+        },
+        {
+          "word": "반",
+          "meaning": "반"
+        },
+        {
+          "word": "성공",
+          "meaning": "성공"
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "label": "영어",
+      "sentence": "Getting started is half the battle.",
+      "pronunciation": "게팅 스타티드 이즈 해프 더 배틀",
+      "keywords": [
+        {
+          "word": "getting started",
+          "meaning": "시작"
+        },
+        {
+          "word": "half",
+          "meaning": "반"
+        },
+        {
+          "word": "battle",
+          "meaning": "성공"
+        }
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "label": "중국어",
+      "sentence": "好的开始是成功的一半。",
+      "pronunciation": "Hǎo de kāishǐ shì chénggōng de yíbàn.",
+      "keywords": [
+        {
+          "word": "开始",
+          "meaning": "시작"
+        },
+        {
+          "word": "一半",
+          "meaning": "반"
+        },
+        {
+          "word": "成功",
+          "meaning": "성공"
+        }
+      ]
+    },
+    {
+      "locale": "de",
+      "label": "독일어",
+      "sentence": "Ein guter Anfang ist der halbe Erfolg.",
+      "pronunciation": "아인 구터 안팡 이스트 데어 할베 에어폴크",
+      "keywords": [
+        {
+          "word": "Anfang",
+          "meaning": "시작"
+        },
+        {
+          "word": "halb",
+          "meaning": "반"
+        },
+        {
+          "word": "Erfolg",
+          "meaning": "성공"
+        }
+      ]
+    },
+    {
+      "locale": "ja",
+      "label": "일본어",
+      "sentence": "始めることは成功の半分です。",
+      "pronunciation": "Hajimeru koto wa seikō no hanbun desu.",
+      "keywords": [
+        {
+          "word": "始める",
+          "meaning": "시작"
+        },
+        {
+          "word": "半分",
+          "meaning": "반"
+        },
+        {
+          "word": "成功",
+          "meaning": "성공"
+        }
+      ]
+    },
+    {
+      "locale": "es",
+      "label": "스페인어",
+      "sentence": "Un buen comienzo es la mitad del éxito.",
+      "pronunciation": "운 부엔 코미엔소 에스 라 미타드 델 엑시토",
+      "keywords": [
+        {
+          "word": "comienzo",
+          "meaning": "시작"
+        },
+        {
+          "word": "mitad",
+          "meaning": "반"
+        },
+        {
+          "word": "éxito",
+          "meaning": "성공"
+        }
+      ]
+    }
+  ],
+  "principle": "작은 시작은 실행의 문을 엽니다.",
+  "missions": {
+    "Goal": "오늘 실천할 작은 행동 하나 선택",
+    "Go": "문장을 소리 내어 읽고 선택한 행동 실천",
+    "Stop": "방해 요소를 잠시 멈추기",
+    "Repeat": "하루 세 번 자율적으로 반복"
+  },
+  "review_status": "AI 초안 검토, 원어민 검수 미실시",
+  "publication_status": "미확인",
+  "audio_status": "미검증"
+}

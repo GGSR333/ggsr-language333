@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "day-005",
+  "date": "2026-12-09",
+  "creator": "Moon Choon Sik",
+  "theme": "나도 실수할 수 있고, 상대도 실수할 수 있습니다.",
+  "url": "https://ggsr333.github.io/ggsr6/",
+  "languages": [
+    {
+      "locale": "ko",
+      "label": "한국어",
+      "sentence": "나도 실수할 수 있고, 상대도 실수할 수 있습니다.",
+      "pronunciation": "Nado silsuhal su itgo, sangdaedo silsuhal su itseumnida.",
+      "keywords": [
+        {
+          "word": "나",
+          "meaning": "나"
+        },
+        {
+          "word": "실수",
+          "meaning": "실수"
+        },
+        {
+          "word": "상대",
+          "meaning": "상대"
+        },
+        {
+          "word": "가능",
+          "meaning": "가능"
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "label": "영어",
+      "sentence": "I can make mistakes, and so can others.",
+      "pronunciation": "아이 캔 메이크 미스테이크스 앤 소 캔 아더즈",
+      "keywords": [
+        {
+          "word": "I",
+          "meaning": "나"
+        },
+        {
+          "word": "mistake",
+          "meaning": "실수"
+        },
+        {
+          "word": "others",
+          "meaning": "상대"
+        },
+        {
+          "word": "can",
+          "meaning": "가능"
+        }
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "label": "중국어",
+      "sentence": "我也会犯错，别人也会犯错。",
+      "pronunciation": "Wǒ yě huì fàncuò, biérén yě huì fàncuò.",
+      "keywords": [
+        {
+          "word": "我",
+          "meaning": "나"
+        },
+        {
+          "word": "犯错",
+          "meaning": "실수"
+        },
+        {
+          "word": "别人",
+          "meaning": "상대"
+        },
+        {
+          "word": "会",
+          "meaning": "가능"
+        }
+      ]
+    },
+    {
+      "locale": "de",
+      "label": "독일어",
+      "sentence": "Ich kann Fehler machen, und andere auch.",
+      "pronunciation": "이히 칸 펠러 마헨 운트 안데레 아우흐",
+      "keywords": [
+        {
+          "word": "ich",
+          "meaning": "나"
+        },
+        {
+          "word": "Fehler",
+          "meaning": "실수"
+        },
+        {
+          "word": "andere",
+          "meaning": "상대"
+        },
+        {
+          "word": "können",
+          "meaning": "가능"
+        }
+      ]
+    },
+    {
+      "locale": "ja",
+      "label": "일본어",
+      "sentence": "私も間違えることがありますし、相手も同じです。",
+      "pronunciation": "Watashi mo machigaeru koto ga arimasu shi, aite mo onaji desu.",
+      "keywords": [
+        {
+          "word": "私",
+          "meaning": "나"
+        },
+        {
+          "word": "間違える",
+          "meaning": "실수"
+        },
+        {
+          "word": "相手",
+          "meaning": "상대"
+        },
+        {
+          "word": "ことがある",
+          "meaning": "가능"
+        }
+      ]
+    },
+    {
+      "locale": "es",
+      "label": "스페인어",
+      "sentence": "Yo puedo cometer errores, y los demás también.",
+      "pronunciation": "요 푸에도 코메테르 에로레스 이 로스 데마스 탐비엔",
+      "keywords": [
+        {
+          "word": "yo",
+          "meaning": "나"
+        },
+        {
+          "word": "error",
+          "meaning": "실수"
+        },
+        {
+          "word": "los demás",
+          "meaning": "상대"
+        },
+        {
+          "word": "poder",
+          "meaning": "가능"
+        }
+      ]
+    }
+  ],
+  "principle": "자신과 상대의 불완전함을 함께 인정합니다.",
+  "missions": {
+    "Goal": "오늘 실천할 작은 행동 하나 선택",
+    "Go": "문장을 소리 내어 읽고 선택한 행동 실천",
+    "Stop": "방해 요소를 잠시 멈추기",
+    "Repeat": "하루 세 번 자율적으로 반복"
+  },
+  "review_status": "AI 초안 검토, 원어민 검수 미실시",
+  "publication_status": "미확인",
+  "audio_status": "미검증"
+}
