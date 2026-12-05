@@ -163,6 +163,170 @@
       "review_status": "AI 초안 검토, 원어민 검수 미실시",
       "publication_status": "미확인",
       "audio_status": "미검증"
+    },
+    {
+      "schema_version": 1,
+      "id": "day-002",
+      "date": "2026-12-06",
+      "creator": "Moon Choon Sik",
+      "theme": "멈추고 다른 관점에서 바라봅니다.",
+      "url": "https://ggsr333.github.io/ggsr6/",
+      "languages": [
+        {
+          "locale": "ko",
+          "label": "한국어",
+          "sentence": "멈추고 다른 관점에서 바라봅니다.",
+          "pronunciation": "Meomchugo dareun gwanjeomeseo barabomnida.",
+          "keywords": [
+            {
+              "word": "멈추다",
+              "meaning": "멈추다·멈춤"
+            },
+            {
+              "word": "다른",
+              "meaning": "다른·바꾸다"
+            },
+            {
+              "word": "관점",
+              "meaning": "관점"
+            },
+            {
+              "word": "바라보다",
+              "meaning": "바라보다"
+            }
+          ]
+        },
+        {
+          "locale": "en",
+          "label": "영어",
+          "sentence": "Pause and look at things from another perspective.",
+          "pronunciation": "포즈 앤 룩 앳 씽즈 프럼 어나더 퍼스펙티브",
+          "keywords": [
+            {
+              "word": "pause",
+              "meaning": "멈추다·멈춤"
+            },
+            {
+              "word": "another",
+              "meaning": "다른·바꾸다"
+            },
+            {
+              "word": "perspective",
+              "meaning": "관점"
+            },
+            {
+              "word": "look",
+              "meaning": "바라보다"
+            }
+          ]
+        },
+        {
+          "locale": "zh-CN",
+          "label": "중국어",
+          "sentence": "停下来，换个角度看问题。",
+          "pronunciation": "Tíng xiàlái, huàn ge jiǎodù kàn wèntí.",
+          "keywords": [
+            {
+              "word": "停下来",
+              "meaning": "멈추다·멈춤"
+            },
+            {
+              "word": "换",
+              "meaning": "다른·바꾸다"
+            },
+            {
+              "word": "角度",
+              "meaning": "관점"
+            },
+            {
+              "word": "看",
+              "meaning": "바라보다"
+            }
+          ]
+        },
+        {
+          "locale": "de",
+          "label": "독일어",
+          "sentence": "Halte inne und betrachte die Dinge aus einer anderen Perspektive.",
+          "pronunciation": "할테 이네 운트 베트라흐테 디 딩에 아우스 아이너 안데렌 페어스펙티베",
+          "keywords": [
+            {
+              "word": "innehalten",
+              "meaning": "멈추다·멈춤"
+            },
+            {
+              "word": "andere",
+              "meaning": "다른·바꾸다"
+            },
+            {
+              "word": "Perspektive",
+              "meaning": "관점"
+            },
+            {
+              "word": "betrachten",
+              "meaning": "바라보다"
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "label": "일본어",
+          "sentence": "立ち止まって、別の視点から物事を見ます。",
+          "pronunciation": "Tachidomatte, betsu no shiten kara monogoto o mimasu.",
+          "keywords": [
+            {
+              "word": "立ち止まる",
+              "meaning": "멈추다·멈춤"
+            },
+            {
+              "word": "別の",
+              "meaning": "다른·바꾸다"
+            },
+            {
+              "word": "視点",
+              "meaning": "관점"
+            },
+            {
+              "word": "見る",
+              "meaning": "바라보다"
+            }
+          ]
+        },
+        {
+          "locale": "es",
+          "label": "스페인어",
+          "sentence": "Haz una pausa y mira las cosas desde otra perspectiva.",
+          "pronunciation": "아스 우나 파우사 이 미라 라스 코사스 데스데 오트라 페르스펙티바",
+          "keywords": [
+            {
+              "word": "pausa",
+              "meaning": "멈추다·멈춤"
+            },
+            {
+              "word": "otra",
+              "meaning": "다른·바꾸다"
+            },
+            {
+              "word": "perspectiva",
+              "meaning": "관점"
+            },
+            {
+              "word": "mirar",
+              "meaning": "바라보다"
+            }
+          ]
+        }
+      ],
+      "principle": "멈춤은 다른 관점을 살피는 기회입니다.",
+      "missions": {
+        "Goal": "오늘 사용할 언어와 상황을 선택하기",
+        "Go": "문장을 소리 내어 읽기",
+        "Stop": "판단하기 전에 잠시 멈추고 다른 관점 살피기",
+        "Repeat": "하루 세 번 자율적으로 반복하기"
+      },
+      "review_status": "AI 초안 검토, 원어민 검수 미실시",
+      "publication_status": "미확인",
+      "audio_status": "미검증"
     }
   ]
 }
