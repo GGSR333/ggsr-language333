@@ -467,6 +467,170 @@
       "review_status": "AI 초안 검토, 원어민 검수 미실시",
       "publication_status": "미확인",
       "audio_status": "미검증"
+    },
+    {
+      "schema_version": 1,
+      "id": "day-004",
+      "date": "2026-12-08",
+      "creator": "Moon Choon Sik",
+      "theme": "천 리 길도 한 걸음부터 시작됩니다.",
+      "url": "https://ggsr333.github.io/ggsr6/",
+      "languages": [
+        {
+          "locale": "ko",
+          "label": "한국어",
+          "sentence": "천 리 길도 한 걸음부터 시작됩니다.",
+          "pronunciation": "Cheon ri gildo han georeumbuteo sijakdoemnida.",
+          "keywords": [
+            {
+              "word": "길",
+              "meaning": "길"
+            },
+            {
+              "word": "천",
+              "meaning": "천"
+            },
+            {
+              "word": "걸음",
+              "meaning": "걸음"
+            },
+            {
+              "word": "시작",
+              "meaning": "시작"
+            }
+          ]
+        },
+        {
+          "locale": "en",
+          "label": "영어",
+          "sentence": "A journey of a thousand miles begins with a single step.",
+          "pronunciation": "어 저니 어브 어 사우전드 마일즈 비긴즈 위드 어 싱글 스텝",
+          "keywords": [
+            {
+              "word": "journey",
+              "meaning": "길"
+            },
+            {
+              "word": "thousand",
+              "meaning": "천"
+            },
+            {
+              "word": "step",
+              "meaning": "걸음"
+            },
+            {
+              "word": "begin",
+              "meaning": "시작"
+            }
+          ]
+        },
+        {
+          "locale": "zh-CN",
+          "label": "중국어",
+          "sentence": "千里之行，始于足下。",
+          "pronunciation": "Qiānlǐ zhī xíng, shǐ yú zúxià.",
+          "keywords": [
+            {
+              "word": "行",
+              "meaning": "길"
+            },
+            {
+              "word": "千",
+              "meaning": "천"
+            },
+            {
+              "word": "足下",
+              "meaning": "걸음"
+            },
+            {
+              "word": "始",
+              "meaning": "시작"
+            }
+          ]
+        },
+        {
+          "locale": "de",
+          "label": "독일어",
+          "sentence": "Auch eine Reise von tausend Meilen beginnt mit einem Schritt.",
+          "pronunciation": "아우흐 아이네 라이제 폰 타우젠트 마일렌 베긴트 밋 아이넴 슈리트",
+          "keywords": [
+            {
+              "word": "Reise",
+              "meaning": "길"
+            },
+            {
+              "word": "tausend",
+              "meaning": "천"
+            },
+            {
+              "word": "Schritt",
+              "meaning": "걸음"
+            },
+            {
+              "word": "beginnen",
+              "meaning": "시작"
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "label": "일본어",
+          "sentence": "千里の道も一歩から始まります。",
+          "pronunciation": "Senri no michi mo ippo kara hajimarimasu.",
+          "keywords": [
+            {
+              "word": "道",
+              "meaning": "길"
+            },
+            {
+              "word": "千",
+              "meaning": "천"
+            },
+            {
+              "word": "一歩",
+              "meaning": "걸음"
+            },
+            {
+              "word": "始まる",
+              "meaning": "시작"
+            }
+          ]
+        },
+        {
+          "locale": "es",
+          "label": "스페인어",
+          "sentence": "Un viaje de mil millas comienza con un solo paso.",
+          "pronunciation": "운 비아헤 데 밀 미야스 코미엔사 콘 운 솔로 파소",
+          "keywords": [
+            {
+              "word": "viaje",
+              "meaning": "길"
+            },
+            {
+              "word": "mil",
+              "meaning": "천"
+            },
+            {
+              "word": "paso",
+              "meaning": "걸음"
+            },
+            {
+              "word": "comenzar",
+              "meaning": "시작"
+            }
+          ]
+        }
+      ],
+      "principle": "큰 목표도 작은 행동에서 출발합니다.",
+      "missions": {
+        "Goal": "오늘 실천할 작은 행동 하나 선택",
+        "Go": "문장을 소리 내어 읽고 선택한 행동 실천",
+        "Stop": "방해 요소를 잠시 멈추기",
+        "Repeat": "하루 세 번 자율적으로 반복"
+      },
+      "review_status": "AI 초안 검토, 원어민 검수 미실시",
+      "publication_status": "미확인",
+      "audio_status": "미검증"
     }
   ]
 }
