@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "day-010",
+  "date": "2026-12-14",
+  "creator": "Moon Choon Sik",
+  "theme": "작은 목표부터 시작합니다.",
+  "url": "https://ggsr333.github.io/ggsr6/",
+  "languages": [
+    {
+      "locale": "ko",
+      "label": "한국어",
+      "sentence": "작은 목표부터 시작합니다.",
+      "pronunciation": "Jageun mokpyobuteo sijakhamnida.",
+      "keywords": [
+        {
+          "word": "작은",
+          "meaning": "작은"
+        },
+        {
+          "word": "목표",
+          "meaning": "목표"
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "label": "영어",
+      "sentence": "I start with a small goal.",
+      "pronunciation": "IPA: /a‍ɪ stˈɑː‍ɹt wɪð ɐ smˈɔːl ɡˈo‍ʊl/",
+      "keywords": [
+        {
+          "word": "small",
+          "meaning": "작은"
+        },
+        {
+          "word": "goal",
+          "meaning": "목표"
+        }
+      ]
+    },
+    {
+      "locale": "zh-CN",
+      "label": "중국어",
+      "sentence": "我从小目标开始。",
+      "pronunciation": "Wǒ cóng xiǎo mùbiāo kāishǐ.",
+      "keywords": [
+        {
+          "word": "小",
+          "meaning": "작은"
+        },
+        {
+          "word": "目标",
+          "meaning": "목표"
+        }
+      ]
+    },
+    {
+      "locale": "de",
+      "label": "독일어",
+      "sentence": "Ich beginne mit einem kleinen Ziel.",
+      "pronunciation": "IPA: /ɪç bəɡˈɪnə mɪt ˌa‍ɪnəm klˈa‍ɪnən t‍sˈiːl/",
+      "keywords": [
+        {
+          "word": "klein",
+          "meaning": "작은"
+        },
+        {
+          "word": "Ziel",
+          "meaning": "목표"
+        }
+      ]
+    },
+    {
+      "locale": "ja",
+      "label": "일본어",
+      "sentence": "小さな目標から始めます。",
+      "pronunciation": "Chiisana mokuhyō kara hajimemasu.",
+      "keywords": [
+        {
+          "word": "小さな",
+          "meaning": "작은"
+        },
+        {
+          "word": "目標",
+          "meaning": "목표"
+        }
+      ]
+    },
+    {
+      "locale": "es",
+      "label": "스페인어",
+      "sentence": "Empiezo con una meta pequeña.",
+      "pronunciation": "IPA: /empjˈeθo kɔn ˈuna mˈeta pekˈeɲa/",
+      "keywords": [
+        {
+          "word": "pequeña",
+          "meaning": "작은"
+        },
+        {
+          "word": "meta",
+          "meaning": "목표"
+        }
+      ]
+    }
+  ],
+  "principle": "목표를 작게 정하면 시작의 부담을 낮출 수 있습니다.",
+  "missions": {
+    "Goal": "오늘 실행할 작은 목표 하나 정하기",
+    "Go": "오늘 문장을 읽고 정한 행동을 한 번 실천하기",
+    "Stop": "학습을 방해하는 행동을 잠시 멈추기",
+    "Repeat": "오늘 문장을 세 번 자율적으로 반복하기"
+  },
+  "review_status": "신규 작성 초안 · 원어민 검수 미실시 · 영어·독일어·스페인어 IPA 자동 생성 참고용",
+  "publication_status": "미확인",
+  "audio_status": "미검증"
+}
