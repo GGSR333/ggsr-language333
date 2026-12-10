@@ -1,5 +1,13 @@
-const CACHE='ggsr-language-08-cover3';
-const ASSETS=['./index.html','./lessons.json','./manifest.json','./icon-192.png','./icon-512.png','./cover.jpg','./language-share.png','./global-cover.jpg'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(a,{cache:'reload'}))).then(()=>self.skipWaiting()))));
+const CACHE='ggsr-language-780-release-v1.0-taegeuk';
+const ASSETS=['./index.html','./lessons.json','./manifest.json','./icon-192.png','./icon-512.png','./cover.jpg','./language-share.png','./global-cover.jpg','./course-780.json','./course.js','./course.css'];
+const scoped=a=>new URL(a,self.registration.scope).href;
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(scoped(a),{cache:'reload'}))))));
+// No skipWaiting: existing sessions retain their current app until closed.
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith((async()=>{const c=await caches.open(CACHE);try{const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r;}catch{return await c.match(e.request)||(e.request.mode==='navigate'?await c.match('./index.html'):null)||Response.error();}})());});
+self.addEventListener('fetch',e=>{const url=new URL(e.request.url);if(e.request.method!=='GET'||!url.href.startsWith(self.registration.scope))return;
+const base=scoped('./');const daily=url.pathname===new URL(scoped('./lessons.json')).pathname;const nav=e.request.mode==='navigate';const asset=ASSETS.find(a=>scoped(a)===url.href);
+if(!daily&&!nav&&!asset)return;
+e.respondWith((async()=>{const c=await caches.open(CACHE);
+if(daily){try{const r=await fetch(e.request);if(r.ok){await c.put(scoped('./lessons.json'),r.clone());return r;}return await c.match(scoped('./lessons.json'))||r;}catch{return await c.match(scoped('./lessons.json'))||Response.error();}}
+// Version-matched shell and course assets; do not mix cached old scripts with new HTML.
+const key=nav?scoped('./index.html'):scoped(asset);return await c.match(key)||Response.error();})());});
