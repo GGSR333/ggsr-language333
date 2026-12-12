@@ -1123,6 +1123,170 @@
       "review_status": "AI 초안 검토, 원어민 검수 미실시",
       "publication_status": "미확인",
       "audio_status": "미검증"
+    },
+    {
+      "schema_version": 1,
+      "id": "day-008",
+      "date": "2026-12-12",
+      "creator": "Moon Choon Sik",
+      "theme": "불필요한 걱정을 잠시 내려놓습니다.",
+      "url": "https://ggsr333.github.io/ggsr6/",
+      "languages": [
+        {
+          "locale": "ko",
+          "label": "한국어",
+          "sentence": "불필요한 걱정을 잠시 내려놓습니다.",
+          "pronunciation": "Bulpiryohan geokjeongeul jamsi naeryeonotseumnida.",
+          "keywords": [
+            {
+              "word": "불필요한",
+              "meaning": "불필요한"
+            },
+            {
+              "word": "걱정",
+              "meaning": "걱정"
+            },
+            {
+              "word": "잠시",
+              "meaning": "잠시"
+            },
+            {
+              "word": "내려놓다",
+              "meaning": "내려놓다"
+            }
+          ]
+        },
+        {
+          "locale": "en",
+          "label": "영어",
+          "sentence": "Let go of unnecessary worries for a moment.",
+          "pronunciation": "렛 고 어브 언네서세리 워리즈 포 어 모먼트",
+          "keywords": [
+            {
+              "word": "unnecessary",
+              "meaning": "불필요한"
+            },
+            {
+              "word": "worry",
+              "meaning": "걱정"
+            },
+            {
+              "word": "moment",
+              "meaning": "잠시"
+            },
+            {
+              "word": "let go",
+              "meaning": "내려놓다"
+            }
+          ]
+        },
+        {
+          "locale": "zh-CN",
+          "label": "중국어",
+          "sentence": "暂时放下不必要的担忧。",
+          "pronunciation": "Zànshí fàngxià bù bìyào de dānyōu.",
+          "keywords": [
+            {
+              "word": "不必要",
+              "meaning": "불필요한"
+            },
+            {
+              "word": "担忧",
+              "meaning": "걱정"
+            },
+            {
+              "word": "暂时",
+              "meaning": "잠시"
+            },
+            {
+              "word": "放下",
+              "meaning": "내려놓다"
+            }
+          ]
+        },
+        {
+          "locale": "de",
+          "label": "독일어",
+          "sentence": "Lass unnötige Sorgen für einen Moment los.",
+          "pronunciation": "라스 운뇌티게 조르겐 퓌어 아이넨 모멘트 로스",
+          "keywords": [
+            {
+              "word": "unnötig",
+              "meaning": "불필요한"
+            },
+            {
+              "word": "Sorge",
+              "meaning": "걱정"
+            },
+            {
+              "word": "Moment",
+              "meaning": "잠시"
+            },
+            {
+              "word": "loslassen",
+              "meaning": "내려놓다"
+            }
+          ]
+        },
+        {
+          "locale": "ja",
+          "label": "일본어",
+          "sentence": "不要な心配をしばらく手放します。",
+          "pronunciation": "Fuyō na shinpai o shibaraku tebanashimasu.",
+          "keywords": [
+            {
+              "word": "不要",
+              "meaning": "불필요한"
+            },
+            {
+              "word": "心配",
+              "meaning": "걱정"
+            },
+            {
+              "word": "しばらく",
+              "meaning": "잠시"
+            },
+            {
+              "word": "手放す",
+              "meaning": "내려놓다"
+            }
+          ]
+        },
+        {
+          "locale": "es",
+          "label": "스페인어",
+          "sentence": "Deja de lado las preocupaciones innecesarias por un momento.",
+          "pronunciation": "데하 데 라도 라스 프레오쿠파시오네스 인네세사리아스 포르 운 모멘토",
+          "keywords": [
+            {
+              "word": "innecesario",
+              "meaning": "불필요한"
+            },
+            {
+              "word": "preocupación",
+              "meaning": "걱정"
+            },
+            {
+              "word": "momento",
+              "meaning": "잠시"
+            },
+            {
+              "word": "dejar de lado",
+              "meaning": "내려놓다"
+            }
+          ]
+        }
+      ],
+      "principle": "멈춤은 에너지를 보존하는 선택입니다.",
+      "missions": {
+        "Goal": "오늘 실천할 작은 행동 하나 선택",
+        "Go": "문장을 소리 내어 읽고 선택한 행동 실천",
+        "Stop": "방해 요소를 잠시 멈추기",
+        "Repeat": "하루 세 번 자율적으로 반복"
+      },
+      "review_status": "AI 초안 검토, 원어민 검수 미실시",
+      "publication_status": "미확인",
+      "audio_status": "미검증"
     }
   ]
 }
