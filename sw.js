@@ -1,5 +1,5 @@
-const CACHE='ggsr-language-780-release-v1.0-taegeuk-testfix1';
-const ASSETS=['./index.html','./lessons.json','./manifest.json','./icon-192.png','./icon-512.png','./cover.jpg','./language-share.png','./global-cover.jpg','./course-780.json','./course.js','./course.css'];
+const CACHE='ggsr-language-780-extension-20261215-v2';
+const ASSETS=['./index.html','./lessons.json','./manifest.json','./icon-192.png','./icon-512.png','./cover.jpg','./language-share.png','./global-cover.jpg','./course-780.json','./course.js','./course.css','./extension.html'];
 const scoped=a=>new URL(a,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(scoped(a),{cache:'reload'}))))));
 // No skipWaiting: existing sessions retain their current app until closed.
@@ -12,4 +12,4 @@ if(!daily&&!nav&&!asset)return;
 e.respondWith((async()=>{const c=await caches.open(CACHE);
 if(daily){try{const r=await fetch(e.request);if(r.ok){await c.put(scoped('./lessons.json'),r.clone());return r;}return await c.match(scoped('./lessons.json'))||r;}catch{return await c.match(scoped('./lessons.json'))||Response.error();}}
 // Version-matched shell and course assets; do not mix cached old scripts with new HTML.
-const key=nav?scoped('./index.html'):scoped(asset);return await c.match(key)||Response.error();})());});
+const key=nav?(url.pathname===new URL(scoped('./extension.html')).pathname?scoped('./extension.html'):scoped('./index.html')):scoped(asset);return await c.match(key)||Response.error();})());});
