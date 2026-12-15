@@ -1,10 +1,12 @@
-const CACHE='ggsr-language-780-release-v1.0-taegeuk';
+const CACHE='ggsr-language-780-release-v1.0-taegeuk-testfix1';
 const ASSETS=['./index.html','./lessons.json','./manifest.json','./icon-192.png','./icon-512.png','./cover.jpg','./language-share.png','./global-cover.jpg','./course-780.json','./course.js','./course.css'];
 const scoped=a=>new URL(a,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(scoped(a),{cache:'reload'}))))));
 // No skipWaiting: existing sessions retain their current app until closed.
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const url=new URL(e.request.url);if(e.request.method!=='GET'||!url.href.startsWith(self.registration.scope))return;
+// Let this standalone diagnostic page load from the network, not the cached app shell.
+if(url.pathname===new URL(scoped('./GGSR333_oldphone_test_v2.html')).pathname)return;
 const base=scoped('./');const daily=url.pathname===new URL(scoped('./lessons.json')).pathname;const nav=e.request.mode==='navigate';const asset=ASSETS.find(a=>scoped(a)===url.href);
 if(!daily&&!nav&&!asset)return;
 e.respondWith((async()=>{const c=await caches.open(CACHE);
