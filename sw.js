@@ -1,4 +1,4 @@
-const CACHE='ggsr-language-780-extension-20261218-label';
+const CACHE='ggsr-language-780-study-20261218-v1';
 const ASSETS=['./index.html','./lessons.json','./manifest.json','./icon-192.png','./icon-512.png','./cover.jpg','./language-share.png','./global-cover.jpg','./course-780.json','./course.js','./course.css','./extension.html'];
 const scoped=a=>new URL(a,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(scoped(a),{cache:'reload'}))))));
